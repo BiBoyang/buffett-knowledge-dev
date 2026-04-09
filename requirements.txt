@@ -1,0 +1,13 @@
+# Embedding - Qwen3-Embedding 本地运行，免费
+sentence-transformers>=2.2.0
+transformers>=4.40.0
+torch
+
+# 向量数据库
+chromadb>=0.4.0
+
+# LLM - DeepSeek (OpenAI 兼容接口)
+openai>=1.0.0
+
+# 数据处理
+python-dotenv

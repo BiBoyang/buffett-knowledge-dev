@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+lightrag_init.log
+website/
+evaluation/
+bm25_cache.json
+chroma_db/
+lightrag_workspace/
+lightrag_workspace_backup/
+*.egg-info/
+dist/
+build/
+.DS_Store
